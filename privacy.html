@@ -310,73 +310,383 @@ ol, ul, li {
   }
 }
 
+/* Mobile-specific styles for the terms page - Add to the end of your CSS */
+
+/* Medium devices (tablets) */
 @media (max-width: 768px) {
+  /* Header/Navbar */
   .navbar {
+    padding: 12px 15px;
+    display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
     gap: 12px;
   }
 
-  .nav-actions {
-    flex-direction: column;
+  .logo {
+    margin-right: 0;
+    justify-content: center;
     width: 100%;
-    align-items: flex-start;
+  }
+
+  .logo img {
+    height: 40px;
+  }
+
+  .nav-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .contact-info {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 15px;
+  }
+
+  .social-icons {
+    justify-content: center;
+    width: 100%;
     gap: 10px;
+  }
+
+  .btn-apply {
+    padding: 8px 16px;
+    font-size: 14px;
+    width: 50%;
+    justify-content: center;
+  }
+
+  .btn-apply img {
+    width: 20px;
+    height: 20px;
+  }
+
+  /* Terms Content */
+  .main-content {
+    padding: 0 15px;
   }
 
   .terms-header {
     padding: 25px 15px;
+    margin: 15px 0 25px;
+  }
+
+  .terms-icon {
+    font-size: 35px;
   }
 
   .terms-title {
     font-size: 22px;
   }
 
+  .section-title {
+    font-size: 18px;
+    margin: 25px 0 12px 0;
+  }
+
+  .terms-text {
+    font-size: 15px;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 25px 20px;
+  }
+
   .footer-top {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
+    text-align: center;
     gap: 15px;
   }
 
-  .footer-bottom {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 15px;
-  }
-}
-
-@media (max-width: 480px) {
-  .logo img {
-    height: 28px;
-  }
-
-  .btn-apply {
-    width: 100%;
+  .logo-area {
     justify-content: center;
-    padding: 12px;
   }
 
   .texas {
-    font-size: 20px;
+    font-size: 26px;
   }
 
   .contact-info {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
     gap: 10px;
   }
 
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
   .social-icons {
-    justify-content: center;
-    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .legal-links {
+    text-align: center;
+    font-size: 14px;
+  }
+}
+
+/* Small devices (landscape phones) */
+@media (max-width: 576px) {
+  /* Header/Navbar */
+  .navbar {
+    padding: 10px 12px;
+  }
+
+  .logo img {
+    height: 35px;
+  }
+
+  .social-circle, .social-circle2 {
+    width: 34px;
+    height: 34px;
+  }
+
+  .social-circle img, .social-circle2 img {
+    width: 16px;
+    height: 16px;
+  }
+
+  /* Terms Content */
+  .terms-header {
+    padding: 20px 12px;
   }
 
   .terms-title {
     font-size: 20px;
   }
 
+  .effective-date {
+    font-size: 14px;
+  }
+
+  .section-title {
+    font-size: 17px;
+  }
+
   .terms-text {
     font-size: 14px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  /* Footer */
+  .texas {
+    font-size: 22px;
+  }
+
+  .divider {
+    height: 25px;
+  }
+
+  .lendio-logo {
+    height: 40px;
+  }
+
+  .contact-info a {
+    font-size: 14px;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 400px) {
+  /* Header/Navbar */
+  .navbar {
+    padding: 8px 10px;
+  }
+
+  .logo img {
+    height: 30px;
+  }
+
+  .social-circle, .social-circle2 {
+    width: 30px;
+    height: 30px;
+  }
+
+  .social-circle img, .social-circle2 img {
+    width: 14px;
+    height: 14px;
+  }
+
+  .btn-apply {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  .btn-apply img {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* Terms Content */
+  .terms-header {
+    padding: 18px 10px;
+    margin: 12px 0 20px;
+  }
+
+  .terms-icon {
+    font-size: 30px;
+  }
+
+  .terms-title {
+    font-size: 18px;
+  }
+
+  .effective-date {
+    font-size: 13px;
+  }
+
+  .section-title {
+    font-size: 16px;
+    margin: 20px 0 10px 0;
+  }
+
+  .terms-text {
+    font-size: 13px;
+  }
+
+  h2 {
+    font-size: 16px;
+  }
+
+  ol, ul, li {
+    font-size: 13px;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 20px 15px;
+  }
+
+  .texas {
+    font-size: 20px;
+  }
+
+  .divider {
+    height: 22px;
+    margin: 0 10px;
+  }
+
+  .lendio-logo {
+    height: 35px;
+  }
+
+  .contact-info a {
+    font-size: 13px;
+  }
+
+  .contact-info .icon {
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+  }
+
+  .legal-links {
+    font-size: 12px;
+  }
+}
+
+/* Very small devices */
+@media (max-width: 350px) {
+  /* Header/Navbar */
+  .navbar {
+    padding: 6px 8px;
+  }
+
+  .logo img {
+    height: 28px;
+  }
+
+  .social-circle, .social-circle2 {
+    width: 28px;
+    height: 28px;
+  }
+
+  .social-circle img, .social-circle2 img {
+    width: 12px;
+    height: 12px;
+  }
+
+  /* Terms Content */
+  .terms-header {
+    padding: 15px 8px;
+  }
+
+  .terms-icon {
+    font-size: 25px;
+  }
+
+  .terms-title {
+    font-size: 17px;
+  }
+
+  .effective-date {
+    font-size: 12px;
+  }
+
+  .section-title {
+    font-size: 15px;
+  }
+
+  .terms-text {
+    font-size: 12px;
+  }
+
+  h2 {
+    font-size: 15px;
+  }
+
+  ol, ul, li {
+    font-size: 12px;
+  }
+
+  /* Footer */
+  .texas {
+    font-size: 18px;
+  }
+
+  .divider {
+    height: 20px;
+    margin: 0 8px;
+  }
+
+  .lendio-logo {
+    height: 30px;
+  }
+
+  .contact-info a {
+    font-size: 12px;
+  }
+
+  .legal-links {
+    font-size: 11px;
+  }
+
+  .separator {
+    margin: 0 5px;
+  }
+}
+
+/* Fix for contact info in footer */
+@media (max-width: 768px) {
+  .contact-info-para {
+    text-align: center;
+    width: 100%;
+  }
+
+  .contact-info {
+    justify-content: center;
   }
 }
 </style>

@@ -705,153 +705,6 @@ body {
   }
 }
 
-@media (max-width: 768px) {
-  .navbar {
-    padding: 12px 15px;
-  }
-
-  .hero {
-    flex-direction: column;
-    padding: 30px 20px;
-    height: auto;
-  }
-
-  .hero-text, .hero-container {
-    max-width: 100%;
-    margin-bottom: 40px;
-  }
-
-  .hero-text h1 {
-    font-size: 28px;
-  }
-
-  .hero-text .sub-text {
-    font-size: 20px;
-  }
-
-  .desc {
-    font-size: 15px;
-  }
-
-  .hero-container {
-    margin-top: 20px;
-  }
-
-  .loan-widget {
-    right: 10px;
-    bottom: -15px;
-    width: 150px;
-    padding: 12px;
-  }
-
-  .bg-rectangle {
-    inset: -15px -15px -15px 15px;
-  }
-
-  .footer-top, .footer-bottom {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .contact-info {
-    margin-top: 15px;
-  }
-
-  .social-icons {
-    margin-bottom: 15px;
-  }
-}
-
-@media (max-width: 576px) {
-  .loan-grid {
-    grid-template-columns: 1fr; /* 1 column on small screens */
-  }
-
-  .apply-box {
-    grid-column: span 1; /* Span 1 column on small screens */
-  }
-
-  .nav-actions {
-    gap: 10px;
-  }
-
-  .social-icons {
-    gap: 8px;
-  }
-
-  .social-circle, .social-circle2 {
-    width: 32px;
-    height: 32px;
-  }
-
-  .btn-apply {
-    padding: 8px 12px;
-    font-size: 14px;
-  }
-
-  .hero {
-    margin: 10px;
-    padding: 20px 15px;
-  }
-
-  .hero-text h1 {
-    font-size: 24px;
-  }
-
-  .hero-text .sub-text {
-    font-size: 18px;
-  }
-
-  .loan-options li {
-    font-size: 14px;
-  }
-
-  .testimonial-card {
-    width: 260px;
-    min-width: 260px;
-  }
-
-  .testimonials h2 {
-    font-size: 24px;
-  }
-
-  .texas {
-    font-size: 22px;
-  }
-
-  .legal-links {
-    font-size: 12px;
-  }
-}
-
-@media (max-width: 400px) {
-  .logo img {
-    height: 24px;
-  }
-
-  .btn-apply span {
-    display: none; /* Hide text on very small screens */
-  }
-
-  .hero-text h1 {
-    font-size: 22px;
-  }
-
-  .loan-widget {
-    width: 130px;
-    padding: 10px;
-  }
-
-  .loan-widget h2 {
-    font-size: 18px;
-  }
-
-  .testimonial-card {
-    width: 240px;
-    min-width: 240px;
-  }
-}
-
 
 /* Media Queries for very large screens */
 @media (min-width: 1600px) {
@@ -955,5 +808,478 @@ body {
   .loan-widget {
     width: 180px;
     right: -75px;
+  }
+}
+
+/* Mobile-specific styles with centered hero text - Add to the end of your CSS */
+
+/* Improve mobile scrolling for testimonials */
+.testimonial-track {
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.testimonial-track::-webkit-scrollbar {
+  display: none;
+}
+
+/* Medium devices (tablets) */
+@media (max-width: 768px) {
+  /* Header/Navbar */
+  .navbar {
+    padding: 12px 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .logo {
+    margin-right: 0;
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+
+  .nav-actions {
+    flex: 1 1 100%;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .contact-info {
+    order: 1;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 15px;
+    margin-top: 5px;
+  }
+
+  .social-icons {
+    order: 0;
+    justify-content: center;
+  }
+
+  .btn-apply {
+    order: 2;
+    margin-top: 5px;
+  }
+
+  /* Hero Section */
+  .hero {
+    flex-direction: column;
+    padding: 30px 20px;
+    margin: 15px;
+    align-items: center; /* Center align content */
+    text-align: center;
+  }
+
+  .hero-text, .hero-container {
+    max-width: 100%;
+    margin-right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-text {
+    margin-bottom: 40px;
+  }
+
+  .hero-text h1 {
+    font-size: 26px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+  .hero-text .sub-text {
+    font-size: 18px;
+    margin-bottom: 6px;
+    text-align: center;
+  }
+
+  .desc {
+    font-size: 14px;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+
+  .loan-options {
+    display: inline-block;
+    margin: 0 auto;
+  }
+
+  .loan-options li {
+    margin-bottom: 10px;
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .btn-start {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 5px;
+  }
+
+  .hero-container {
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 20px;
+    position: relative;
+  }
+
+  .bg-rectangle {
+    inset: -20px -20px -20px 20px;
+  }
+
+  .loan-widget {
+    right: -20px;
+    bottom: -15px;
+    width: 140px;
+    padding: 12px;
+  }
+
+  /* Loan Grid */
+  .loan-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 0 10px;
+  }
+
+  .loan-card {
+    padding: 20px 15px;
+  }
+
+  .loan-card h3 {
+    font-size: 16px;
+  }
+
+  .loan-card p {
+    font-size: 14px;
+  }
+
+  /* Testimonials */
+  .testimonials {
+    margin: 40px auto;
+    padding: 0 15px;
+  }
+
+  .testimonials h2 {
+    font-size: 24px;
+  }
+
+  /* Footer */
+  .footer-top {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .logo-area {
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .footer .social-icons {
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .legal-links {
+    text-align: center;
+    width: 100%;
+  }
+
+  .texas {
+    font-size: 22px;
+  }
+}
+
+/* Small devices (landscape phones) */
+@media (max-width: 576px) {
+  /* Header adjustments */
+  .navbar {
+    padding: 10px 12px;
+  }
+
+  .logo img {
+    height: 35px;
+  }
+
+  .contact-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .contact-info a {
+    font-size: 13px;
+  }
+
+  .social-icons {
+    gap: 8px;
+  }
+
+  .social-circle, .social-circle2 {
+    width: 30px;
+    height: 30px;
+  }
+
+  .btn-apply {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+
+  /* Hero section */
+  .hero {
+    padding: 25px 15px;
+    margin: 10px;
+  }
+
+  .hero-text h1 {
+    font-size: 24px;
+  }
+
+  .hero-text .sub-text {
+    font-size: 16px;
+  }
+
+  .hero-container {
+    max-width: 320px;
+  }
+
+  .loan-widget {
+    right: -10px;
+    width: 130px;
+    padding: 10px;
+  }
+
+  /* Loan grid */
+  .loan-grid {
+    grid-template-columns: 1fr;
+    max-width: 350px;
+    margin: 0 auto;
+  }
+
+  .apply-box {
+    grid-column: span 1;
+  }
+
+  /* Testimonials */
+  .testimonial-card {
+    width: 280px;
+    min-width: 280px;
+  }
+
+  .testimonials h2 {
+    font-size: 22px;
+  }
+
+  /* Footer */
+  .texas {
+    font-size: 20px;
+  }
+
+  .legal-links {
+    font-size: 11px;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 400px) {
+  /* Header refinements */
+  .navbar {
+    padding: 8px 10px;
+  }
+
+  .logo img {
+    height: 30px;
+  }
+
+  .contact-info a {
+    font-size: 12px;
+  }
+
+  .contact-info .icon {
+    width: 14px;
+    height: 14px;
+    margin-right: 4px;
+  }
+
+  .social-icons {
+    gap: 6px;
+  }
+
+  .social-circle, .social-circle2 {
+    width: 28px;
+    height: 28px;
+  }
+
+  .social-circle img, .social-circle2 img {
+    width: 12px;
+    height: 12px;
+  }
+
+  .btn-apply {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  /* Hero section */
+  .hero {
+    padding: 20px 12px;
+  }
+
+  .hero-text h1 {
+    font-size: 22px;
+  }
+
+  .hero-text .sub-text {
+    font-size: 15px;
+  }
+
+  .desc {
+    font-size: 13px;
+  }
+
+  .loan-options li {
+    font-size: 13px;
+    margin-bottom: 8px;
+  }
+
+  .loan-options li img {
+    width: 16px;
+    height: 16px;
+  }
+
+  .hero-container {
+    max-width: 280px;
+  }
+
+  .loan-widget {
+    right: -5px;
+    bottom: -10px;
+    width: 120px;
+    padding: 8px;
+  }
+
+  .loan-widget h2 {
+    font-size: 16px;
+    margin: 3px 0 5px 0;
+  }
+
+  .loan-widget .small-text {
+    font-size: 10px;
+  }
+
+  .loan-widget-details {
+    font-size: 10px;
+  }
+
+  /* Testimonials */
+  .testimonial-card {
+    width: 260px;
+    min-width: 260px;
+  }
+
+  /* Footer */
+  .texas {
+    font-size: 18px;
+  }
+
+  .divider {
+    height: 24px;
+  }
+}
+
+/* Very small devices */
+@media (max-width: 350px) {
+  /* Header */
+  .navbar {
+    padding: 6px 8px;
+  }
+
+  .logo img {
+    height: 28px;
+  }
+
+  .social-circle, .social-circle2 {
+    width: 26px;
+    height: 26px;
+  }
+
+  .social-circle img, .social-circle2 img {
+    width: 11px;
+    height: 11px;
+  }
+
+  .btn-apply {
+    padding: 5px 10px;
+  }
+
+  /* Hero section */
+  .hero {
+    padding: 15px 10px;
+  }
+
+  .hero-text h1 {
+    font-size: 20px;
+  }
+
+  .hero-text .sub-text {
+    font-size: 14px;
+  }
+
+  .desc {
+    font-size: 12px;
+  }
+
+  .loan-options li {
+    font-size: 12px;
+  }
+
+  .loan-options li img {
+    width: 14px;
+    height: 14px;
+  }
+
+  .hero-container {
+    max-width: 240px;
+  }
+
+  .loan-widget {
+    width: 110px;
+    padding: 6px;
+  }
+
+  .loan-widget h2 {
+    font-size: 14px;
+  }
+
+  /* Testimonials */
+  .testimonial-card {
+    width: 240px;
+    min-width: 240px;
+  }
+
+  /* Loan cards */
+  .loan-card {
+    padding: 15px 10px;
+  }
+
+  .loan-card h3 {
+    font-size: 15px;
+  }
+
+  .loan-card p {
+    font-size: 13px;
   }
 }
